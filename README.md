@@ -1,5 +1,14 @@
 # Baskerville
 
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/baskerville?label=WordPress.org)](https://wordpress.org/themes/baskerville/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/baskerville)](https://wordpress.org/themes/baskerville/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/baskerville)](https://wordpress.org/support/theme/baskerville/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 4.5+](https://img.shields.io/badge/WordPress-4.5%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.4+](https://img.shields.io/badge/PHP-5.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-baskerville.andersnoren.se-1f1f1f)](https://baskerville.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=baskerville)
+
 Baskerville is a beautiful, responsive and retina-ready masonry theme for hoarders. It's the perfect way to showcase your posts, videos, images and galleries, and share your favorite quotes and links. Features responsive design, retina-ready assets, full-width header image, Block Editor support, support for all post formats, custom logo upload, four page templates (including a contributors template), editor styling and translation-ready code.
 
 ![Baskerville](https://github.com/andersnoren/baskerville/blob/master/screenshot.jpg)
@@ -7,7 +16,7 @@ Baskerville is a beautiful, responsive and retina-ready masonry theme for hoarde
 You can download the latest stable release of Baskerville [from WordPress.org](https://wordpress.org/themes/baskerville/).
 
 ## Installing Baskerville
-1. Download the latest stable version of Baskerville through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Baskerville”. You can also download it from [WordPress.org](https://wordpress.org/themes/baskerville/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
